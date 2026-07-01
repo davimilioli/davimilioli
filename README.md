@@ -29,7 +29,7 @@
 
 ###
 
-<p align="left">Sou um desenvolvedor web dedicado a transformar ideias em soluções digitais por meio de habilidades técnicas e criatividade. Estou sempre em busca de novos desafios e oportunidades para evoluir profissionalmente.<br><br>- 🔭 Hoje atuo construindo sites, sistemas e aplicações eficientes<br>- 📚 Atualmente focado em aprimorar minhas habilidades com a stack moderna do ecossistema React/Next.js<br>- ⚡ No tempo livre me dedico a evoluir tecnicamente, criando projetos pessoais e estudos de caso</p>
+<p align="left">Sou um Desenvolvedor Full-Stack dedicado a transformar ideias em soluções digitais por meio de habilidades técnicas e criatividade. Estou sempre em busca de novos desafios e oportunidades para evoluir profissionalmente.<br><br>- 🔭 Hoje atuo construindo sites, sistemas e aplicações eficientes<br>- 📚 Atualmente focado em aprimorar minhas habilidades com a stack moderna do ecossistema React/Next.js<br>- ⚡ No tempo livre me dedico a evoluir tecnicamente, criando projetos pessoais e estudos de caso</p>
 
 ###
 
@@ -38,7 +38,7 @@
 ###
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,angular,sass,tailwindcss,nodejs,php,mysql,figma,git" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,angular,sass,tailwindcss,html,css,jquery,bootstrap,nodejs,php,prisma,mysql,sqlite,figma,git,github,linux" />
 </div>
 
 ###
@@ -47,6 +47,6 @@
 
 ###
 
-<div align="center">
+<div>
   <img src="https://streak-stats.demolab.com?user=davimilioli&theme=dark&border_radius=5&locale=pt_BR" alt="GitHub Streak" />
 </div>
